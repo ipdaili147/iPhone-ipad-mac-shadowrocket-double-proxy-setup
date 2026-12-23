@@ -1,5 +1,7 @@
 # 如何配置VPN，在苹果/iPad/Mac上使用，通过小火箭，实现双层代理？
 
+点击链接查看视频操作教程：[https://www.youtube.com/shorts/zADDk7P0nVw](https://www.youtube.com/shorts/zADDk7P0nVw)
+
 部分苹果/iPad/Mac设备的伙伴要为设备配置全局代理，且使用场景较为多样，这时可以使用小火箭。由于市面上购买的许多 Socks5 代理 IP  无法在中国大陆直接访问，您需要先准备好自己的梯子节点，再通过小火箭配置双层代理，将 Socks5 代理流量经梯子节点转发出去。
 
 注意：小火箭软件需要海外id，付费购买哈，软件图标详情见下图
